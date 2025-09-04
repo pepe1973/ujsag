@@ -19,3 +19,19 @@ body {
     justify-content: center;
     height: 100vh;
 }
+
+#nav-kontener {
+    float: left;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    list-style-type: none;
+    padding: 1em;
+    width: 10%;
+}
+
+#nav-kontener li a {
+    color: blue;
+    font-size: 30px;
+    text-decoration: none;
+}

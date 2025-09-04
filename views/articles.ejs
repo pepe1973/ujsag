@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="hu">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="/css/articles.css">
+        <title>Cikkek</title>
+    </head>
+    <body>
+        <%- include('nav.ejs') %>
+        <div id="articles-kontener">
+            <h1>Cikkek</h1>
+            <ul>
+            <% for( let i = 0; i < articles.length; i++ ) { %>
+                <% if (articles[i].statusz) { %>
+                    <li>Cikk szerzője: <%= articles[i].szerzo %></li>
+                    <li>Cikk tartalma: <%= articles[i].cikk %></li>
+                <% } %>
+            <% } %>
+            </ul>
+        </div>
+    </body>
+</html>
